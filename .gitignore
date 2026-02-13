@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Models (too large for git)
+models/
+*.pth
+*.pt
+*.bin
+*.onnx
+*.pb
+
+# Audio files
+*.wav
+*.mp3
+*.MP3
+*.flac
+*.ogg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+recognition_result.txt
+output.wav
+test_audio.wav
+声音样本.MP3
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+nul
+
+# Claude metadata
+.claude/
